@@ -1,0 +1,2 @@
+# 02_PLANEACION_20_Conceptos_tecnologias_arquitectura_desarrollo_web
+Conceptos tecnologias arquitectura desarrollo web
